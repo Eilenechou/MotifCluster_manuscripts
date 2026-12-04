@@ -1,0 +1,9 @@
+
+MCAST:
+
+./mcast --output-ethresh 10000 --motif-pthresh 0.001 --oc ../../simu_chr16_results_0.001 ../../chr16_phb1.meme ../../simulation_compare_chr16.fasta
+
+
+Cluster-Buster:
+
+./cbust -c 0 -m 0 -t 0 ../chr16phb1.cb ../simulation_compare_chr16.fa  > ../cbust_chr16_simu_results.csv 

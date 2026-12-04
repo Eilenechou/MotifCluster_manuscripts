@@ -1,0 +1,9 @@
+
+MCAST:
+
+./mcast --output-ethresh 10000 --motif-pthresh default is 0.001 --oc ../../mcast_chr12_final_results ../../motif.meme ../../chr12.fasta
+
+
+Cluster-Buster:
+
+./cbust -c 0 -m 0 -t 0  ../MA0752.1_new.cb ../chr12.fa > ../cbust_chr12_final_results.csv 
